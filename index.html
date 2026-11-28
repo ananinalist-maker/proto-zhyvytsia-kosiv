@@ -16,12 +16,13 @@
 <link rel="preload" as="image" href="media/sad.webp">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2214%22 fill=%22%23121a12%22/%3E%3Cpath d=%22M16 4v24M4 16h24M7.5 7.5l17 17M24.5 7.5l-17 17%22 stroke=%22%23e2b26a%22 stroke-width=%222%22/%3E%3C/svg%3E">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Садиба «Живиця»","address":{"@type":"PostalAddress","streetAddress":"вулиця Незалежності, 105","addressLocality":"Косів","addressRegion":"Івано-Франківська область","postalCode":"78600","addressCountry":"UA"},"geo":{"@type":"GeoCoordinates","latitude":48.3162166,"longitude":25.0878976},"telephone":"+380687246426","image":"media/sad.webp","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Сауна з басейном","value":true},{"@type":"LocationFeatureSpecification","name":"Кухня для гостей","value":true},{"@type":"LocationFeatureSpecification","name":"Мангал і альтанки","value":true}]}
+{"@context":"https://schema.org","@type":"LodgingBusiness","name":"Садиба «Живиця»","address":{"@type":"PostalAddress","streetAddress":"вулиця Незалежності, 105","addressLocality":"Косів","addressRegion":"Івано-Франківська область","postalCode":"78600","addressCountry":"UA"},"geo":{"@type":"GeoCoordinates","latitude":48.3162166,"longitude":25.0878976},"telephone":"+380687246426","priceRange":"від 1200 грн за добу","image":"media/sad.webp","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Сауна з басейном","value":true},{"@type":"LocationFeatureSpecification","name":"Кухня для гостей","value":true},{"@type":"LocationFeatureSpecification","name":"Мангал і альтанки","value":true}]}
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Як далеко садиба від автостанції Косова?","acceptedAnswer":{"@type":"Answer","text":"Від 2 до 4 хвилин пішки. Поруч базарчик, магазини й стоянка таксі, а сама садиба стоїть у тихому провулку."}},
 {"@type":"Question","name":"Чи можна готувати самим?","acceptedAnswer":{"@type":"Answer","text":"Так, на першому поверсі є кухня для гостей, а в саду мурований мангал і альтанки."}},
+{"@type":"Question","name":"Скільки коштує номер?","acceptedAnswer":{"@type":"Answer","text":"Полулюкс 1500 грн за добу, стандарт у мансарді на 2 гостей 1200 грн, на 3 1500 грн, на 4 1800 грн. З 20 грудня по 10 січня полулюкс 2000 грн, стандарт на 300 грн дорожче."}},
 {"@type":"Question","name":"Чи є сауна?","acceptedAnswer":{"@type":"Answer","text":"Є сауна з великим басейном, кімнатою відпочинку і більярдом. Коли її нагріти, домовляйтеся з господарями."}},
 {"@type":"Question","name":"Чи можна з дітьми?","acceptedAnswer":{"@type":"Answer","text":"Так. У саду гойдалка і ставок із золотими рибками, гості часто приїжджають з дітьми."}},
 {"@type":"Question","name":"Як забронювати без Booking?","acceptedAnswer":{"@type":"Answer","text":"Оберіть дати у формі на сайті: заявка з датами відкриється у Viber садиби, господар відповість і назве ціну."}},
@@ -139,7 +140,7 @@ section{position:relative}
 .arches{display:grid;grid-template-columns:1.25fr 1fr 1fr;grid-template-rows:auto auto;gap:18px}
 .arch{position:relative;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--moss);margin:0}
 .arch img{width:100%;height:100%;object-fit:cover;transform:scale(1.12);transition:transform 1.6s var(--ease)}
-.arch figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 18px;background:linear-gradient(to top,rgba(10,14,10,.8),transparent);font-size:15px}
+.arch figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 20px 18px;background:linear-gradient(to top,rgba(10,14,10,.8),transparent);font-size:16px}
 .arch figcaption b{display:block;font-family:var(--serif);font-weight:400;font-size:24px;color:#fff}
 .arch.rv{clip-path:inset(100% 0 0 0 round 999px 999px 18px 18px);transition:clip-path 1.3s var(--ease)}
 .arch.rv.in{clip-path:inset(0 0 0 0 round 999px 999px 18px 18px)}
@@ -165,22 +166,37 @@ section{position:relative}
 
 /* Номери */
 .rooms{background:var(--moss)}
-.rooms-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
-.stack{position:relative;height:600px}
-.stack figure{position:absolute;margin:0;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px rgba(0,0,0,.4);transition:transform .8s var(--ease)}
-.stack img{width:100%;height:100%;object-fit:cover}
-.s1{left:0;top:0;width:68%;height:74%}
-.s2{right:0;top:12%;width:40%;height:56%}
-.s3{left:22%;bottom:0;width:40%;height:42%}
-.stack:hover .s1{transform:translate(-8px,-8px)}
-.stack:hover .s2{transform:translate(10px,-4px)}
-.stack:hover .s3{transform:translate(4px,10px)}
-.types{display:flex;gap:10px;flex-wrap:wrap;margin:26px 0}
-.types span{padding:10px 18px;border-radius:999px;border:1px solid rgba(243,236,223,.3);font-size:15px}
 .ticks{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px}
 .ticks li{display:flex;gap:12px;align-items:flex-start;color:var(--mute)}
 .ticks li svg{width:20px;height:20px;color:var(--honey);flex:none;margin-top:4px}
-.price-note{font-size:16px;color:var(--mute);margin-bottom:22px;border-left:2px solid var(--honey);padding-left:14px}
+
+/* Номери: картки */
+.rooms .sec-head p{color:var(--mute)}
+.room-cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.rc{background:var(--forest);border-radius:26px;overflow:hidden;border:1px solid rgba(243,236,223,.12);display:flex;flex-direction:column}
+.rc-ph{position:relative;aspect-ratio:4/3;background:#1a1a14}
+.rc-strip{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain}
+.rc-strip::-webkit-scrollbar{display:none}
+.rc-strip img{flex:0 0 100%;width:100%;height:100%;object-fit:cover;scroll-snap-align:start}
+.rc-b{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(13,18,13,.55);color:#fff;display:grid;place-items:center;cursor:pointer;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.rc-b svg{width:18px;height:18px}.rc-prev{left:12px}.rc-next{right:12px}
+.rc-b:hover{background:rgba(13,18,13,.8)}
+.rc-n{position:absolute;right:14px;bottom:12px;padding:4px 10px;border-radius:999px;background:rgba(13,18,13,.6);font-size:13px}
+.rc-body{padding:26px 28px 30px;display:flex;flex-direction:column;gap:14px;flex:1}
+.rc-body .btn{align-self:flex-start;margin-top:auto}
+.rc h3{font-size:clamp(30px,3vw,40px)}
+.rc .ticks{margin:0}
+.price{display:flex;align-items:baseline;gap:10px}
+.price b{font-family:var(--serif);font-weight:400;font-size:56px;line-height:1;color:var(--honey);font-variant-numeric:tabular-nums}
+.price span{color:var(--mute)}
+.hol{display:flex;gap:10px;align-items:center;font-size:16px;color:#cfe0ea;background:rgba(160,196,214,.1);border:1px solid rgba(160,196,214,.25);border-radius:14px;padding:10px 14px}
+.hol svg{width:22px;height:22px;flex:none;color:#cfe0ea}
+.cap{display:flex;gap:6px;background:rgba(243,236,223,.08);border-radius:999px;padding:4px;align-self:flex-start}
+.cap button{min-height:44px;padding:0 18px;border:0;border-radius:999px;background:none;color:var(--paper);font:600 15px var(--sans);cursor:pointer;transition:background .25s,color .25s}
+.cap button[aria-selected=true]{background:var(--honey);color:var(--brown)}
+.est{background:#fff;border:1px dashed #b9ab92;border-radius:14px;padding:12px 14px;font-size:16px;color:var(--brown);display:none}
+.est.on{display:block}
+.est b{font-family:var(--serif);font-weight:400;font-size:26px}
 
 /* Поруч */
 .near{background:var(--forest);overflow:hidden}
@@ -316,7 +332,8 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
   .a1{grid-column:span 2;grid-row:auto;min-height:0;height:440px}
   .a2,.a3,.a4,.a5{height:300px}
   .have-grid{grid-template-columns:1fr 1fr}
-  .rooms-grid,.where-grid,.book-grid{grid-template-columns:1fr;gap:40px}
+  .where-grid,.book-grid{grid-template-columns:1fr;gap:40px}
+  .room-cards{grid-template-columns:1fr}
   .route{grid-template-columns:1fr 1fr}
   .ft-grid{grid-template-columns:1fr}
 }
@@ -346,10 +363,10 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
   .a2,.a3,.a4,.a5{height:360px}
   .have-grid{grid-template-columns:1fr}
   .hv{padding:28px 22px}
+  .rc-body{padding:22px 20px 24px}
+  .price b{font-size:46px}
   .rosette-bg{width:300px;height:300px;right:-110px;top:-110px}
-  .stack{height:440px}
-  .s1{width:82%;height:62%}.s2{width:46%;height:42%;top:30%}.s3{left:6%;width:52%;height:36%}
-  .near-hero{min-height:620px;border-radius:22px}
+      .near-hero{min-height:620px;border-radius:22px}
   .near-hero:after{background:linear-gradient(0deg,rgba(10,14,10,.92) 0%,rgba(10,14,10,.4) 60%,rgba(10,14,10,.1) 100%)}
   .near-in{padding:26px 22px}
   .route{gap:12px}
@@ -410,7 +427,7 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
       </div>
       <div class="cards">
         <button class="card" data-lb="2" aria-label="Відкрити фото ставка"><img src="media/stavok.webp" alt="Ставок із золотими рибками біля будинку" width="1200" height="1600"><span class="card__lab"><span class="card__play"><svg viewBox="0 0 10 12" fill="#3b1a0a"><path d="M0 0l10 6-10 6z"/></svg></span>Ставок із&nbsp;рибками</span></button>
-        <button class="card card--metric" data-lb="0" aria-label="Відкрити фото саду"><img src="media/pivonii.webp" alt="Півонії й туї вздовж доріжки" width="1200" height="1600"><span class="card__lab"><span class="card__big">2 хв</span>до&nbsp;автостанції пішки</span></button>
+        <button class="card card--metric" data-lb="7" aria-label="Відкрити фото будинку"><img src="media/dim.webp" alt="Головний будинок садиби з вивіскою «Живиця»" width="1400" height="1050"><span class="card__lab"><span class="card__big">2&nbsp;хв</span>до&nbsp;автостанції пішки</span></button>
         <button class="card" data-lb="8" aria-label="Відкрити фото садиби взимку"><img src="media/zyma.webp" alt="Альтанки садиби під снігом" width="1200" height="675"><span class="card__lab"><span class="card__play"><svg viewBox="0 0 10 12" fill="#3b1a0a"><path d="M0 0l10 6-10 6z"/></svg></span>Садиба взимку</span></button>
       </div>
       <div class="dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
@@ -444,8 +461,8 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
       <figure class="arch rv a1" data-lb="1"><img src="media/sad.webp" alt="Бруківка серед туй і дерев'яні будинки садиби" width="1920" height="1440" loading="lazy"><figcaption><b>Двір</b>Туї, ялинки, будинки з&nbsp;дерева</figcaption></figure>
       <figure class="arch rv a2" data-lb="2"><img src="media/stavok.webp" alt="Ставок із золотими рибками" width="1200" height="1600" loading="lazy"><canvas class="fish" aria-hidden="true"></canvas><figcaption><b>Ставок</b>Золоті рибки й&nbsp;плескіт води</figcaption></figure>
       <figure class="arch rv a3" data-lb="0"><img src="media/pivonii.webp" alt="Півонії біля доріжки" width="1200" height="1600" loading="lazy"><figcaption><b>Півонії</b>Цвітуть уздовж доріжок</figcaption></figure>
-      <figure class="arch rv a4" data-lb="3"><img src="media/hoidalka.webp" alt="Гойдалка серед ялинок" width="1200" height="675" loading="lazy"><figcaption><b>Гойдалка</b>Для дітей і&nbsp;дорослих</figcaption></figure>
-      <figure class="arch rv a5" data-lb="4"><img src="media/budynok.webp" alt="Дерев'яний будинок із верандою" width="1200" height="900" loading="lazy"><figcaption><b>Будинки</b>Дерев’яні, з&nbsp;верандами</figcaption></figure>
+      <figure class="arch rv a4" data-lb="3"><img src="media/pich.webp" alt="Кам’яна піч із мангалом у дворі" width="1400" height="1050" loading="lazy"><figcaption><b>Піч і&nbsp;мангал</b>Кам’яні, під дерев’яним дахом</figcaption></figure>
+      <figure class="arch rv a5" data-lb="4"><img src="media/altanka.webp" alt="Плетена альтанка з великим столом" width="1400" height="1050" loading="lazy"><figcaption><b>Альтанка</b>Плетена з&nbsp;гілок, з&nbsp;великим столом</figcaption></figure>
     </div>
   </div>
 </section>
@@ -461,7 +478,7 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
       <div class="hv"><div class="big" data-count="2">0</div><h3>хвилини до&nbsp;автостанції</h3><p>Пішки. Поруч базарчик, магазини й&nbsp;таксі, а&nbsp;садиба в&nbsp;тихому провулку.</p></div>
       <div class="hv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 40h32M12 40V22h24v18M10 22l14-12 14 12"/><path d="M19 30c0-3 2-3 2-6M25 30c0-3 2-3 2-6"/></svg><h3>Сауна з&nbsp;басейном</h3><p>Великий басейн, кімната відпочинку і&nbsp;більярд. Коли нагріти, домовтеся з&nbsp;господарями.</p></div>
       <div class="hv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="8" y="14" width="32" height="26" rx="3"/><path d="M8 22h32M15 18h2M21 18h2"/><circle cx="24" cy="31" r="5"/></svg><h3>Кухня для гостей</h3><p>На&nbsp;першому поверсі, з&nbsp;посудом. Готуйте що&nbsp;забажаєте.</p></div>
-      <div class="hv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 26h28l-3 12H13z"/><path d="M18 26c-2-4 2-6 0-10M24 26c-2-4 2-6 0-10M30 26c-2-4 2-6 0-10"/></svg><h3>Мангал і&nbsp;альтанки</h3><p>Мурований мангал і&nbsp;альтанки в&nbsp;саду, влітку вечеряють просто неба.</p></div>
+      <div class="hv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 26h28l-3 12H13z"/><path d="M18 26c-2-4 2-6 0-10M24 26c-2-4 2-6 0-10M30 26c-2-4 2-6 0-10"/></svg><h3>Піч, мангал, альтанки</h3><p>Кам’яна піч із&nbsp;мангалом і&nbsp;плетена альтанка з&nbsp;великим столом.</p></div>
       <div class="hv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 18h20v8a10 10 0 0 1-20 0z"/><path d="M34 20h3a4 4 0 0 1 0 8h-4M12 42h24"/><path d="M20 8c0 3 3 3 3 6M26 8c0 3 3 3 3 6"/></svg><h3>Чай із&nbsp;карпатських трав</h3><p>Запашний трав’яний чай і&nbsp;гірський мед можна замовити в&nbsp;господарів.</p></div>
       <div class="hv"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 8v30M38 8v30M10 8h28"/><path d="M18 8v18M30 8v18M16 26h16"/></svg><h3>Гойдалка і&nbsp;ставок</h3><p>Діти дивляться на&nbsp;рибок і&nbsp;гойдаються, поки дорослі відпочивають в&nbsp;альтанці.</p></div>
     </div>
@@ -469,24 +486,43 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
 </section>
 
 <section class="rooms sec" id="nomery">
-  <div class="wrap rooms-grid">
-    <div class="stack" data-lb-group>
-      <figure class="s1" data-lb="5"><img src="media/nomer.webp" alt="Номер з дерев'яними стінами і виходом на балкон" width="1200" height="1200" loading="lazy"></figure>
-      <figure class="s2" data-lb="6"><img src="media/galereia.webp" alt="Дерев'яна засклена галерея між будинками" width="1200" height="1600" loading="lazy"></figure>
-      <figure class="s3" data-lb="7"><img src="media/sanvuzol.webp" alt="Санвузол із душем" width="1200" height="890" loading="lazy"></figure>
+  <div class="wrap">
+    <div class="sec-head">
+      <div><div class="eyebrow">Номери і&nbsp;ціни</div><h2>Дерев’яні будинки, кожна кімната по‑своєму</h2></div>
+      <p>Гуцульські килими, стіни з&nbsp;дерева, у&nbsp;мансарді вікна просто в&nbsp;даху. Ціни за&nbsp;номер за&nbsp;добу, кухня на&nbsp;першому поверсі спільна для гостей.</p>
     </div>
-    <div>
-      <div class="eyebrow">Номери</div>
-      <h2 style="font-size:clamp(38px,4.6vw,62px);margin:12px 0 18px">Дерев’яні будинки, кожна кімната по‑своєму</h2>
-      <p style="color:var(--mute)">Гості пишуть про художнє оформлення кожної кімнати. Чисто і&nbsp;тепло.</p>
-      <div class="types"><span>Люкс</span><span>Полулюкс на&nbsp;двох</span><span>Стандарт</span></div>
-      <ul class="ticks">
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Холодильник у&nbsp;номері, кухня на&nbsp;першому поверсі</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Санвузол із&nbsp;душем, постіль і&nbsp;рушники</li>
-        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Безкоштовний Wi-Fi</li>
-      </ul>
-      <p class="price-note">Ціну на&nbsp;ваші дати назве господар у&nbsp;Viber. Напишіть, скільки вас і&nbsp;на&nbsp;які дні.</p>
-      <a class="btn btn--honey" href="#bron">Дізнатися ціну</a>
+    <div class="room-cards">
+      <article class="rc">
+        <div class="rc-ph"><div class="rc-strip"><img src="media/pl1.webp" alt="Полулюкс: двоспальне ліжко, гуцульські килими" width="1400" height="1050" loading="lazy"><img src="media/pl2.webp" alt="Полулюкс: диван і столик біля вікна" width="1400" height="1050" loading="lazy"><img src="media/pl3.webp" alt="Полулюкс із двома ліжками" width="1400" height="1050" loading="lazy"><img src="media/pl4.webp" alt="Зона відпочинку в полулюксі" width="1400" height="1050" loading="lazy"><img src="media/pl5.webp" alt="Санвузол полулюксу з душовою кабіною" width="1050" height="1400" loading="lazy"><img src="media/pl6.webp" alt="Санвузол із душем" width="1050" height="1400" loading="lazy"></div><button class="rc-b rc-prev" aria-label="Попереднє фото: полулюкс"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button class="rc-b rc-next" aria-label="Наступне фото: полулюкс"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button><span class="rc-n">1 / 6</span></div>
+        <div class="rc-body">
+          <h3>Полулюкс</h3>
+          <div class="price"><b>1500</b><span>грн за&nbsp;добу</span></div>
+          <div class="hol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg>З&nbsp;20&nbsp;грудня по&nbsp;10&nbsp;січня: 2000&nbsp;грн за&nbsp;добу</div>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Свій санвузол із&nbsp;душовою кабіною</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Двоспальне ліжко або&nbsp;два окремі</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Диван, столик, чайник, телевізор</li>
+          </ul>
+          <a class="btn btn--honey" href="#bron" data-room="Полулюкс">Обрати дати</a>
+        </div>
+      </article>
+      <article class="rc">
+        <div class="rc-ph"><div class="rc-strip"><img src="media/st1.webp" alt="Мансардний номер із вікном у даху" width="1400" height="1050" loading="lazy"><img src="media/st2.webp" alt="Мансардний номер на кілька ліжок" width="1400" height="1050" loading="lazy"><img src="media/st3.webp" alt="Мансардний номер на двох" width="1400" height="1050" loading="lazy"></div><button class="rc-b rc-prev" aria-label="Попереднє фото: стандарт"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button><button class="rc-b rc-next" aria-label="Наступне фото: стандарт"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button><span class="rc-n">1 / 3</span></div>
+        <div class="rc-body">
+          <h3>Стандарт у&nbsp;мансарді</h3>
+          <div class="cap" role="tablist" aria-label="Скільки місць">
+            <button role="tab" aria-selected="true" data-p="1200" data-r="Стандарт на 2">на&nbsp;2</button><button role="tab" aria-selected="false" data-p="1500" data-r="Стандарт на 3">на&nbsp;3</button><button role="tab" aria-selected="false" data-p="1800" data-r="Стандарт на 4">на&nbsp;4</button>
+          </div>
+          <div class="price"><b id="stPrice">1200</b><span>грн за&nbsp;добу</span></div>
+          <div class="hol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2"/></svg>З&nbsp;20&nbsp;грудня по&nbsp;10&nbsp;січня: на&nbsp;300&nbsp;грн дорожче</div>
+          <ul class="ticks">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Вікна в&nbsp;даху, дерев’яні стіни</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Туалети на&nbsp;поверсі: 2&nbsp;на&nbsp;5&nbsp;кімнат</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12l5 5L20 6"/></svg>Постіль і&nbsp;рушники</li>
+          </ul>
+          <a class="btn btn--honey" href="#bron" data-room="Стандарт на 2" id="stBtn">Обрати дати</a>
+        </div>
+      </article>
     </div>
   </div>
 </section>
@@ -502,10 +538,10 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
       </div>
     </div>
     <div class="route">
-      <div class="stop rv2" style="--w:40%"><b>43 хв</b><span>до&nbsp;Коломиї машиною</span><i class="bar"></i></div>
-      <div class="stop rv2" style="--w:45%"><b>49 хв</b><span>до&nbsp;Шешорських водоспадів</span><i class="bar"></i></div>
-      <div class="stop rv2" style="--w:50%"><b>54 хв</b><span>до&nbsp;Верховини</span><i class="bar"></i></div>
-      <div class="stop rv2" style="--w:100%"><b>1 год 50</b><span>до&nbsp;Івано-Франківська</span><i class="bar"></i></div>
+      <div class="stop rv2" style="--w:40%"><b>43&nbsp;хв</b><span>до&nbsp;Коломиї машиною</span><i class="bar"></i></div>
+      <div class="stop rv2" style="--w:45%"><b>49&nbsp;хв</b><span>до&nbsp;Шешорських водоспадів</span><i class="bar"></i></div>
+      <div class="stop rv2" style="--w:50%"><b>54&nbsp;хв</b><span>до&nbsp;Верховини</span><i class="bar"></i></div>
+      <div class="stop rv2" style="--w:100%"><b>1&nbsp;год 50</b><span>до&nbsp;Івано-Франківська</span><i class="bar"></i></div>
     </div>
     <div class="walk"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="27" cy="8" r="4"/><path d="M22 44l4-14-6-6 3-10 8 6 6 2M20 24l-6 4-2 8M26 30l6 6 2 8"/></svg><div><b>2 хвилини пішки</b><br>від автостанції Косова. Можна приїхати автобусом і&nbsp;не&nbsp;шукати таксі.</div></div>
   </div>
@@ -518,7 +554,7 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
     <div class="winter-card">
       <div class="eyebrow">Зима</div>
       <h2>Новий рік у&nbsp;засніженому саду</h2>
-      <p>Гості пишуть, що&nbsp;номери теплі. Сауна з&nbsp;басейном у&nbsp;дворі, а&nbsp;сад під снігом виглядає як&nbsp;на&nbsp;листівці. Ціну на&nbsp;свята краще уточнити заздалегідь.</p>
+      <p>Гості пишуть, що&nbsp;номери теплі, сауна з&nbsp;басейном у&nbsp;дворі. З&nbsp;20&nbsp;грудня по&nbsp;10&nbsp;січня святкові ціни: полулюкс 2000&nbsp;грн, стандарт на&nbsp;300&nbsp;грн дорожче.</p>
       <a class="btn btn--honey" href="#bron" data-wish="Новий рік">Запитати про Новий рік</a>
     </div>
   </div>
@@ -551,7 +587,7 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
     <div>
       <div class="eyebrow">Як&nbsp;доїхати</div>
       <div class="addr">Косів, вулиця Незалежності, 105</div>
-      <p>Від автостанції від 2 до&nbsp;4 хвилин пішки, провулком угору. Поруч продуктовий магазин, базарчик і&nbsp;стоянка таксі.</p>
+      <p>Від автостанції від 2 до&nbsp;4&nbsp;хвилин пішки, провулком угору. Поруч продуктовий магазин, базарчик і&nbsp;стоянка таксі.</p>
       <div class="btns">
         <a class="btn btn--honey" href="https://maps.google.com/?cid=12437333396214127407" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Маршрут</a>
         <a class="btn btn--line" href="tel:+380687246426"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>Подзвонити</a>
@@ -576,7 +612,7 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
       </div>
       <div class="row">
         <div class="f"><span>Гостей</span><div class="stepper"><button type="button" id="gMinus" aria-label="Менше гостей">−</button><output id="gN" aria-live="polite">2</output><button type="button" id="gPlus" aria-label="Більше гостей">+</button></div></div>
-        <label class="f">Номер<select id="room"><option>Ще&nbsp;не&nbsp;знаю, порадьте</option><option>Люкс</option><option>Полулюкс на&nbsp;двох</option><option>Стандарт</option><option>Кілька номерів для компанії</option></select></label>
+        <label class="f">Номер<select id="room"><option value="">Ще&nbsp;не&nbsp;знаю, порадьте</option><option value="Полулюкс">Полулюкс, 1500 грн</option><option value="Стандарт на 2">Стандарт на&nbsp;2, 1200 грн</option><option value="Стандарт на 3">Стандарт на&nbsp;3, 1500 грн</option><option value="Стандарт на 4">Стандарт на&nbsp;4, 1800 грн</option><option value="Кілька номерів">Кілька номерів для компанії</option></select></label>
       </div>
       <div class="f"><span>Що&nbsp;ще&nbsp;важливо</span>
         <div class="chips" id="wish">
@@ -588,6 +624,7 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
         </div>
       </div>
       <label class="f">Побажання<textarea id="note" placeholder="Наприклад: приїдемо автобусом увечері"></textarea></label>
+      <div class="est" id="est" aria-live="polite"></div>
       <div class="form-msg" id="formMsg" role="alert"></div>
       <div class="form-btns">
         <button class="btn btn--viber" type="submit" id="send"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.4 2C7 2.1 3.2 3.6 2.6 9c-.4 3.3-.2 6.6 2.7 8.6v3c0 .5.6.8 1 .4l2.4-2.5c1.1.2 2.3.3 3.5.2 4.6-.2 8.6-1.6 9.2-7.1.4-3.6-.1-7-3.3-8.7C16.8 2.3 14.2 1.9 11.4 2z"/></svg>Написати у&nbsp;Viber</button>
@@ -601,7 +638,8 @@ footer.ft{background:var(--ink);padding:60px 0 110px;color:var(--mute);font-size
   <div class="wrap">
     <div class="sec-head"><div><div class="eyebrow">Питання</div><h2>Перш ніж бронювати</h2></div></div>
     <div class="faq-list">
-      <details><summary>Як&nbsp;далеко садиба від автостанції Косова?</summary><p>Від 2 до&nbsp;4 хвилин пішки. Поруч базарчик, магазини й&nbsp;стоянка таксі, а&nbsp;сама садиба стоїть у&nbsp;тихому провулку.</p></details>
+      <details><summary>Скільки коштує номер?</summary><p>Полулюкс 1500&nbsp;грн за&nbsp;добу, стандарт у&nbsp;мансарді на&nbsp;2&nbsp;гостей 1200&nbsp;грн, на&nbsp;3 1500&nbsp;грн, на&nbsp;4 1800&nbsp;грн. З&nbsp;20&nbsp;грудня по&nbsp;10&nbsp;січня полулюкс 2000&nbsp;грн, стандарт на&nbsp;300&nbsp;грн дорожче.</p></details>
+      <details><summary>Як&nbsp;далеко садиба від автостанції Косова?</summary><p>Від 2 до&nbsp;4&nbsp;хвилин пішки. Поруч базарчик, магазини й&nbsp;стоянка таксі, а&nbsp;сама садиба стоїть у&nbsp;тихому провулку.</p></details>
       <details><summary>Чи&nbsp;можна готувати самим?</summary><p>Так, на&nbsp;першому поверсі є&nbsp;кухня для гостей, а&nbsp;в&nbsp;саду мурований мангал і&nbsp;альтанки.</p></details>
       <details><summary>Чи&nbsp;є&nbsp;сауна?</summary><p>Є&nbsp;сауна з&nbsp;великим басейном, кімнатою відпочинку і&nbsp;більярдом. Коли її&nbsp;нагріти, домовляйтеся з&nbsp;господарями.</p></details>
       <details><summary>Чи&nbsp;можна з&nbsp;дітьми?</summary><p>Так. У&nbsp;саду гойдалка і&nbsp;ставок із&nbsp;золотими рибками, гості часто приїжджають з&nbsp;дітьми.</p></details>
@@ -714,7 +752,7 @@ $('#rvNext').addEventListener('click',()=>rt.scrollBy({left:stepW(),behavior:'sm
 $('#rvPrev').addEventListener('click',()=>rt.scrollBy({left:-stepW(),behavior:'smooth'}));
 
 /* ---- lightbox ---- */
-const G=[['pivonii','Півонії вздовж доріжки'],['sad','Двір садиби'],['stavok','Ставок із золотими рибками'],['hoidalka','Гойдалка серед ялинок'],['budynok','Дерев\'яний будинок із верандою'],['nomer','Номер'],['galereia','Засклена галерея'],['sanvuzol','Санвузол із душем'],['zyma','Садиба взимку'],['osin','Гори біля Косова восени']];
+const G=[['pivonii','Півонії вздовж доріжки'],['sad','Двір садиби'],['stavok','Ставок із золотими рибками'],['pich','Кам’яна піч із мангалом'],['altanka','Плетена альтанка'],['pl1','Полулюкс'],['st1','Стандарт у мансарді'],['dim','Головний будинок із вивіскою'],['zyma','Садиба взимку'],['osin','Гори біля Косова восени'],['dvir2','Двір і будинки'],['galereia2','Галерея вздовж будинку'],['topiar','Підстрижені туї в саду'],['hoidalka','Гойдалка серед ялинок']];
 const lb=$('#lb'), lbImg=$('#lbImg'), lbCap=$('#lbCap'); let li=0;
 function show(i){li=(i+G.length)%G.length;lbImg.src='media/'+G[li][0]+'.webp';lbImg.alt=G[li][1];lbCap.textContent=G[li][1]}
 function lbOpen(i){show(i);lb.classList.add('open');lb.setAttribute('aria-hidden','false')}
@@ -737,6 +775,26 @@ dOut.addEventListener('change',()=>$('#fOut').classList.remove('err'));
 $('#gMinus').onclick=()=>{guests=Math.max(1,guests-1);gN.textContent=guests};
 $('#gPlus').onclick=()=>{guests=Math.min(30,guests+1);gN.textContent=guests};
 $$('[data-wish]').forEach(a=>a.addEventListener('click',()=>{const c=$(`#wish input[value="${a.dataset.wish}"]`);if(c)c.checked=true}));
+
+/* ---- room photo strips ---- */
+$$('.rc-ph').forEach(ph=>{const st=ph.querySelector('.rc-strip'),n=ph.querySelector('.rc-n'),k=st.children.length;
+  const go=d=>st.scrollBy({left:d*st.clientWidth,behavior:'smooth'});
+  ph.querySelector('.rc-prev').onclick=()=>go(-1); ph.querySelector('.rc-next').onclick=()=>go(1);
+  st.addEventListener('scroll',()=>{n.textContent=(Math.round(st.scrollLeft/st.clientWidth)+1)+' / '+k},{passive:true})});
+/* ---- standard capacity tabs ---- */
+const stP=$('#stPrice'), stBtn=$('#stBtn');
+function countTo(el,to){const from=+el.textContent||0,t0=performance.now();const f=t=>{const k=clamp((t-t0)/450,0,1);el.textContent=Math.round(from+(to-from)*ease(k));if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}
+$$('.cap button').forEach(b=>b.addEventListener('click',()=>{$$('.cap button').forEach(x=>x.setAttribute('aria-selected',x===b));countTo(stP,+b.dataset.p);stBtn.dataset.room=b.dataset.r}));
+$$('[data-room]').forEach(a=>a.addEventListener('click',()=>{$('#room').value=a.dataset.room;estimate()}));
+/* ---- estimate ---- */
+const PRICE={'Полулюкс':[1500,2000],'Стандарт на 2':[1200,1500],'Стандарт на 3':[1500,1800],'Стандарт на 4':[1800,2100]};
+const HOL0='2026-12-20', HOL1='2027-01-10';
+function calc(){const r=PRICE[$('#room').value];if(!r||!dIn.value||!dOut.value||dOut.value<=dIn.value)return null;
+  let sum=0,n=0,h=0;for(let d=new Date(dIn.value+'T12:00');iso(d)<dOut.value;d.setDate(d.getDate()+1)){const hol=iso(d)>=HOL0&&iso(d)<=HOL1;sum+=hol?r[1]:r[0];n++;if(hol)h++}
+  return {sum,n,h}}
+function estimate(){const e=$('#est'),c=calc();if(!c){e.classList.remove('on');return}
+  e.innerHTML=`Орієнтовно: <b>${c.sum.toLocaleString('uk-UA')} грн</b> за ${c.n} ${c.n===1?'ніч':c.n<5?'ночі':'ночей'}`+(c.h?` (святкових: ${c.h})`:'')+'. Точну ціну підтвердить господар.';e.classList.add('on')}
+['change','input'].forEach(ev=>{dIn.addEventListener(ev,estimate);dOut.addEventListener(ev,estimate);$('#room').addEventListener(ev,estimate)});
 const fmt=s=>s.split('-').reverse().join('.');
 const toast=$('#toast'); let tt;
 function say(t){toast.textContent=t;toast.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>toast.classList.remove('on'),6000)}
@@ -751,7 +809,7 @@ $('#bk').addEventListener('submit',async e=>{
   const note=$('#note').value.trim().slice(0,500);
   const text=['Добрий день! Хочу забронювати в садибі «Живиця».',
     `Дати: з ${fmt(dIn.value)} по ${fmt(dOut.value)}, ночей: ${nights}`,
-    `Гостей: ${guests}`, `Номер: ${$('#room').value}`,
+    `Гостей: ${guests}`, `Номер: ${$('#room').value||'ще не знаю, порадьте'}`, (()=>{const c=calc();return c?`Орієнтовно за сайтом: ${c.sum} грн`:''})(),
     w.length?`Важливо: ${w.join(', ')}`:'', note?`Побажання: ${note}`:'' ,'Яка буде ціна?'].filter(Boolean).join('\n');
   const btn=$('#send'); btn.disabled=true; setTimeout(()=>btn.disabled=false,2500);
   let copied=false; try{await navigator.clipboard.writeText(text);copied=true}catch(_){}
